@@ -118,6 +118,12 @@ The whole product depends on agent state reaching the frontend. Test it before a
 
 ---
 
+## Author
+
+**Hein Htet Phyo** — [GitHub](https://github.com/HeinHtet-Phyo)
+
+---
+
 ## Status
 
 Hackathon build. Feature freeze 17:30. See `TeamExecutionPlan.md` for current task ownership.
